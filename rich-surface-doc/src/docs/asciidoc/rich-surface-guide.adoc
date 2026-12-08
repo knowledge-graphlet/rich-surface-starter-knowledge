@@ -4,7 +4,6 @@
 :toc: left
 :toclevels: 2
 :sectnums:
-:source-highlighter: rouge
 :icons: font
 
 [preface]
